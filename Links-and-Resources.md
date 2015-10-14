@@ -18,5 +18,6 @@
 
 ## Resources
 
-
 [Stanford NLP Group](http://nlp.stanford.edu/read/) - papers and such.
+
+[Visual Information Theory](http://colah.github.io/posts/2015-09-Visual-Information/) - long but interesting post on entropy and such.
