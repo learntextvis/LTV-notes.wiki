@@ -2,11 +2,13 @@
 
 __Merge, modify and remix at will!__
 
+Initial content comes from brain dump from Lynn. Needs organizing. Also, we should decide how much analysis and how much vis goes into the initial version.
+
 ## Text Analysis Topics
 
 ### Basic Concepts
 
-* define corpus and other oft used terms
+* define corpus, stop words,  and other oft used terms
 * word counts
 * words in context (concordances)
 * stop words, POS (parts of speech)
