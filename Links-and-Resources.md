@@ -4,7 +4,13 @@
 
 [Visualizing your Google History](http://datastori.es/visualizing-your-google-search-history-with-lisa-charlotte-rost-ds61/) Data Stories with [Lisa Charlotte Rost](http://www.lisacharlotterost.de/).
 
+[Lynn's TextVis Pinterest](https://www.pinterest.com/arnicas/textvis/)
 
+[Lynn's Text Links on Delicious](https://delicious.com/arnicas/text) -- covers a lot of analytics work
+
+[Lynn's Combined Text and Infovis links on Delicious](https://delicious.com/arnicas/text,infovis) -- More focused for now
+
+[TextVis Research Browser](http://textvis.lnu.se/) -- Academic papers on text vis.  We/I need to start going through these to pull out the ones we care most about. Now I have an academic access to conf proceeedings.
 
 ## Tools
 
