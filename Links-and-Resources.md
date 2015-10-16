@@ -12,6 +12,10 @@
 
 [TextVis Research Browser](http://textvis.lnu.se/) -- Academic papers on text vis.  We/I need to start going through these to pull out the ones we care most about. Now I have an academic access to conf proceeedings.
 
+[To See or Not to See](http://www.thomaswilhelm.eu/shakespeare/output/twelfthnight.html#) visualization of structured text around shakespeare plays
+
+[Poem Mage](http://www.sci.utah.edu/~nmccurdy/Poemage/) and [Visualizing Poetry](http://www.cs.utah.edu/~miriah/projects/) from Miriah Meyer are awesome views into visualizing rhyme and poem structure.
+
 ## Tools
 
 [RiTa](http://rednoise.org/rita/index.php) - JS NLP tool. Lots of good tutorials too.
